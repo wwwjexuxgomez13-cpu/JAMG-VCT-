@@ -1,3 +1,5 @@
+"JAMG — HUMAN ETHICS FIRST",
+
 JAMG VCT S.A.S.
 
 www.jamgvct.co {
